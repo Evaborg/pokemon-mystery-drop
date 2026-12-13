@@ -1,18 +1,27 @@
-# Pokémon Mystery Drop 🎮⚡
+Pokémon Mystery Drop 🎮⚡
 
-Eine kleine, mobile Weihnachts-Quest mit drei Pokémon-Rätseln und einer freigeschalteten Geschenk-Belohnung.
+Ein kleines interaktives Pokémon-Rätselspiel im Gaming-Stil.
 
-## Lokal testen
-Einfach `index.html` im Browser öffnen.
+Über das Projekt
 
-## Veröffentlichung mit GitHub Pages
-1. Im Repository **Settings → Pages** öffnen.
-2. Unter **Build and deployment** als Source **GitHub Actions** auswählen.
-3. Der Workflow `.github/workflows/pages.yml` veröffentlicht die Seite automatisch nach jedem Push auf `main`.
-4. Die Website sollte anschließend unter `https://evaborg.github.io/pokemon-mystery-drop/` erreichbar sein. GitHub Pages kann ein paar Minuten brauchen.
+Pokémon Mystery Drop ist ein browserbasiertes Mini-Game mit mehreren Rätseln rund um die Welt der Pokémon.
 
-## Anpassen
-- Rätsel und Antworten stehen im Array `missions` am Ende von `index.html`.
-- Den Gutscheinbetrag findest du im HTML beim Text `15 €`.
+Spieler lösen Schritt für Schritt verschiedene Aufgaben und schalten am Ende eine geheime Botschaft frei.
 
-Das Projekt verwendet ein eigenständiges Pixel-Gaming-Design und keine offiziellen Pokémon-Bilddateien oder Logos.
+Spiel starten
+
+1. Öffne die Datei index.html in einem Browser.
+2. Folge den Anweisungen auf dem Bildschirm.
+3. Löse alle Rätsel und entdecke die geheime Botschaft.
+
+Online spielen
+
+Das Spiel kann über GitHub Pages veröffentlicht und anschließend über einen Link oder QR-Code aufgerufen werden.
+
+Technologie
+
+* HTML
+* CSS
+* JavaScript
+
+Keine Installation und keine zusätzlichen Programme erforderlich.
